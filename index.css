@@ -1,0 +1,44 @@
+
+* { margin: 0; padding: 0 }
+body, html { background-color: #282828; }
+body, html { width: 100vw; height: 100vh; }
+body, html { overflow: hidden }
+body, html { display: flex; justify-content: center; align-items: center; }
+
+.character{ display: flex; flex-direction: column; align-items: center }
+
+#head {width: 45px; height: 45px; background-color: white; position: relative; top: -40px;}
+#body{ transform: rotateZ(90deg); display: flex; flex-direction: row; align-items: center}
+
+#hips{ position: relative;}
+
+.pivot{ width: 15px; height: 15px; display: flex; flex-direction: column; justify-content: flex-start;}
+.segment{ width: 75px; height: 15px; background-color: #eee;}
+.segment.arm{ width: 55px; height: 15px;}
+
+.bounce{ animation: bounce 1s ease-in-out infinite alternate;}
+.swing{ animation: swing 1s ease-in-out infinite alternate;}
+.swing-2{ animation: swing-2 1s ease-in-out infinite alternate;}
+
+
+.bg-dark { background-color: #aaa;}
+
+.delay-500 { animation-delay: 500ms }
+.delay-1000 { animation-delay: 1000ms }
+
+.absolute {position: absolute; }
+
+@keyframes bounce {
+    0% { transform: translateY(3px)}
+    50% { transform: translateY(-7px)}
+    100% { transform: translateY(3px)}
+}
+@keyframes swing {
+    from { transform: rotateZ(-30deg)}
+    to { transform: rotateZ(30deg)}
+}
+
+@keyframes swing-2 {
+    from { transform: rotateZ(0deg)}
+    to { transform: rotateZ(30deg)}
+}

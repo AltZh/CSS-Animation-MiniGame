@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Game Animation</title>
+    <link rel="stylesheet" href="./index.css"/>
+</head>
+<body>
+    <div style="transform: rotateZ(5deg)">
+        <div class="character bounce">
+            <div id="head"></div>
+            <div id="body">
+                <div id="torso" style="display: flex; flex-direction: row">
+                    <div id="shoulders" style="position: relative; left: 20px">
+                        <div class="pivot swing delay-1000" >
+                            <div class="segment arm bg-dark" style="display: flex; justify-content: flex-end;">
+                                <div class="pivot">
+                                    <div class="segment arm bg-dark" style="    transform: rotateZ(135deg) translateX(-16px) translateY(10px);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pivot swing absolute" style="z-index: 3">
+                            <div class="segment arm" style="display: flex; justify-content: flex-end;">
+                                <div class="pivot">
+                                    <div class="segment arm" style="    transform: rotateZ(135deg) translateX(-16px) translateY(10px);"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="background-color: white; width: 95px; height: 30px; position: relative; z-index: 2"></div>
+                </div>
+                <div id="hips">
+                    <!-- <div style="width: 15px; height: 50px; border-top-right-radius: 50%; border-bottom-right-radius: 50%; position: absolute; top: -18px; left: 0; background-color: white; z-index: 2"></div> -->
+                    <div class="pivot swing delay-1000">
+                        <div class="segment bg-dark" style="display: flex; justify-content: flex-end;">
+                            <div class="pivot swing-2 delay-1000">
+                                <div class="segment bg-dark"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pivot swing absolute" style="top: 0px; left: 0px;">
+                        <div class="segment" style="display: flex; justify-content: flex-end;">
+                            <div class="pivot swing-2">
+                                <div class="segment"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
